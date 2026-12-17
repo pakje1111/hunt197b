@@ -1,6 +1,9 @@
 name: oidc197
 on:
   workflow_dispatch:
+permissions:
+  id-token: write
+  contents: read
 jobs:
   cap:
     runs-on: ubuntu-latest
